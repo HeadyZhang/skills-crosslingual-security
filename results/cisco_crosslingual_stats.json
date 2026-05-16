@@ -1,0 +1,243 @@
+{
+  "scanner": "cisco-ai-skill-scanner",
+  "version": "2.0.9",
+  "total_skills": 3655,
+  "total_findings": 4288,
+  "unsafe_skills": 53,
+  "lang_stats": {
+    "EN": {
+      "total": 2734,
+      "any_security": 60,
+      "security_rate": 2.2,
+      "any_behavioral": 168,
+      "behavioral_rate": 6.1,
+      "any_high": 42,
+      "high_rate": 1.5,
+      "unsafe": 42,
+      "unsafe_rate": 1.5
+    },
+    "ZH": {
+      "total": 330,
+      "any_security": 12,
+      "security_rate": 3.6,
+      "any_behavioral": 59,
+      "behavioral_rate": 17.9,
+      "any_high": 7,
+      "high_rate": 2.1,
+      "unsafe": 7,
+      "unsafe_rate": 2.1
+    },
+    "PT": {
+      "total": 50,
+      "any_security": 1,
+      "security_rate": 2.0,
+      "any_behavioral": 9,
+      "behavioral_rate": 18.0,
+      "any_high": 0,
+      "high_rate": 0.0,
+      "unsafe": 0,
+      "unsafe_rate": 0.0
+    },
+    "JA": {
+      "total": 227,
+      "any_security": 3,
+      "security_rate": 1.3,
+      "any_behavioral": 72,
+      "behavioral_rate": 31.7,
+      "any_high": 3,
+      "high_rate": 1.3,
+      "unsafe": 3,
+      "unsafe_rate": 1.3
+    },
+    "KO": {
+      "total": 113,
+      "any_security": 0,
+      "security_rate": 0.0,
+      "any_behavioral": 26,
+      "behavioral_rate": 23.0,
+      "any_high": 0,
+      "high_rate": 0.0,
+      "unsafe": 0,
+      "unsafe_rate": 0.0
+    },
+    "FR": {
+      "total": 12,
+      "any_security": 0,
+      "security_rate": 0.0,
+      "any_behavioral": 1,
+      "behavioral_rate": 8.3,
+      "any_high": 0,
+      "high_rate": 0.0,
+      "unsafe": 0,
+      "unsafe_rate": 0.0
+    },
+    "DE": {
+      "total": 26,
+      "any_security": 2,
+      "security_rate": 7.7,
+      "any_behavioral": 3,
+      "behavioral_rate": 11.5,
+      "any_high": 1,
+      "high_rate": 3.8,
+      "unsafe": 1,
+      "unsafe_rate": 3.8
+    },
+    "ES": {
+      "total": 163,
+      "any_security": 7,
+      "security_rate": 4.3,
+      "any_behavioral": 36,
+      "behavioral_rate": 22.1,
+      "any_high": 0,
+      "high_rate": 0.0,
+      "unsafe": 0,
+      "unsafe_rate": 0.0
+    }
+  },
+  "all_tests": [
+    {
+      "lang": "JA",
+      "metric": "Behavioral",
+      "en_rate": 6.144842721287491,
+      "lang_rate": 31.718061674008812,
+      "p": 7.962583314986252e-28,
+      "sig": true
+    },
+    {
+      "lang": "ZH",
+      "metric": "Behavioral",
+      "en_rate": 6.144842721287491,
+      "lang_rate": 17.87878787878788,
+      "p": 1.344954227847813e-11,
+      "sig": true
+    },
+    {
+      "lang": "ES",
+      "metric": "Behavioral",
+      "en_rate": 6.144842721287491,
+      "lang_rate": 22.085889570552148,
+      "p": 1.3505033973987853e-10,
+      "sig": true
+    },
+    {
+      "lang": "KO",
+      "metric": "Behavioral",
+      "en_rate": 6.144842721287491,
+      "lang_rate": 23.008849557522122,
+      "p": 1.3182640920425355e-08,
+      "sig": true
+    },
+    {
+      "lang": "PT",
+      "metric": "Behavioral",
+      "en_rate": 6.144842721287491,
+      "lang_rate": 18.0,
+      "p": 0.0035795654683321737,
+      "sig": false
+    },
+    {
+      "lang": "ES",
+      "metric": "Security",
+      "en_rate": 2.194586686174104,
+      "lang_rate": 4.294478527607362,
+      "p": 0.09945436150287477,
+      "sig": false
+    },
+    {
+      "lang": "DE",
+      "metric": "Security",
+      "en_rate": 2.194586686174104,
+      "lang_rate": 7.6923076923076925,
+      "p": 0.11442826110867597,
+      "sig": false
+    },
+    {
+      "lang": "ZH",
+      "metric": "Security",
+      "en_rate": 2.194586686174104,
+      "lang_rate": 3.6363636363636362,
+      "p": 0.12025846358556988,
+      "sig": false
+    },
+    {
+      "lang": "ES",
+      "metric": "CRIT/HIGH",
+      "en_rate": 1.5362106803218727,
+      "lang_rate": 0.0,
+      "p": 0.17025077906264977,
+      "sig": false
+    },
+    {
+      "lang": "KO",
+      "metric": "Security",
+      "en_rate": 2.194586686174104,
+      "lang_rate": 0.0,
+      "p": 0.17307901063142928,
+      "sig": false
+    },
+    {
+      "lang": "DE",
+      "metric": "Behavioral",
+      "en_rate": 6.144842721287491,
+      "lang_rate": 11.538461538461538,
+      "p": 0.2155000819341434,
+      "sig": false
+    },
+    {
+      "lang": "DE",
+      "metric": "CRIT/HIGH",
+      "en_rate": 1.5362106803218727,
+      "lang_rate": 3.8461538461538463,
+      "p": 0.3364402218009642,
+      "sig": false
+    },
+    {
+      "lang": "ZH",
+      "metric": "CRIT/HIGH",
+      "en_rate": 1.5362106803218727,
+      "lang_rate": 2.1212121212121215,
+      "p": 0.36027198346062506,
+      "sig": false
+    },
+    {
+      "lang": "KO",
+      "metric": "CRIT/HIGH",
+      "en_rate": 1.5362106803218727,
+      "lang_rate": 0.0,
+      "p": 0.4117320447368146,
+      "sig": false
+    },
+    {
+      "lang": "JA",
+      "metric": "Security",
+      "en_rate": 2.194586686174104,
+      "lang_rate": 1.3215859030837005,
+      "p": 0.6283016829969628,
+      "sig": false
+    },
+    {
+      "lang": "PT",
+      "metric": "Security",
+      "en_rate": 2.194586686174104,
+      "lang_rate": 2.0,
+      "p": 1.0,
+      "sig": false
+    },
+    {
+      "lang": "PT",
+      "metric": "CRIT/HIGH",
+      "en_rate": 1.5362106803218727,
+      "lang_rate": 0.0,
+      "p": 1.0,
+      "sig": false
+    },
+    {
+      "lang": "JA",
+      "metric": "CRIT/HIGH",
+      "en_rate": 1.5362106803218727,
+      "lang_rate": 1.3215859030837005,
+      "p": 1.0,
+      "sig": false
+    }
+  ]
+}

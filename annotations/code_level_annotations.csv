@@ -1,0 +1,468 @@
+skill_file,language,rule_id,message,line,confidence,code_context,annotator_label,annotator_notes
+profbernardoj__everclaw-community-branches__SKILL.md.md,EN,AGENT-046,,0,0.75,"---
+name: everclaw
+version: 2026.4.19.0328
+description: Open-source first AI inference — GLM-5 as default, Claude as fallback only. Own your inference forever via the [REDACTED] decentralized network. Stake MOR tokens, access GLM-5, GLM-4.7 Flash, Kimi K2.5, and 30+ models with persistent inference by recycling staked MOR. Open-source first model router routes all tiers to [REDACTED] by default — Claude only kicks in as an escape hatch when needed. Includes [REDACTED] API Gateway bootstrap for z",FP,"Cryptocurrency/decentralized network skill. ""Tokens"" refers to MOR crypto tokens, not credential store access."
+majiayu000__claude-skill-registry__skills__other__other__skills-skilldoai-skilldo-24__SKILL.md.md,EN,AGENT-004,,0,0.45,"---
+
+name: beautifulsoup4
+description: Parse, search, and modify HTML/XML documents by building a navigable tree of tags and text.
+version: 4.14.3
+ecosystem: python
+license: MIT License
+generated_with: gpt-5.2
+---
+",FP,Package metadata for beautifulsoup4. No credential present.
+sickn33__antigravity-awesome-skills__plugins__antigravity-awesome-skills-claude__skills__readme__SKILL.MD.md,EN,AGENT-004,,0,0.9,"---
+name: readme
+description: ""You are an expert technical writer creating comprehensive project documentation. Your goal is to write a README.md that is absurdly thorough—the kind of documentation you wish every project had.""
+risk: safe
+source: ""https://github.com/Shpigford/skills/tree/main/readme""
+date_added: ""2026-02-27""
+---
+
+# README Generator
+",FP,README generator skill description. No credential present.
+findinfinitelabs__chuuk__.claude__skills__security-environment-standards__SKILL.md.md,EN,AGENT-004,,0,0.35,"---
+name: security-environment-standards
+description: Security and environment configuration standards for web applications, including environment variable management, secure coding practices, and production deployment security. Use when setting up environments, configuring security, or deploying applications.
+---
+
+# Security & Environment Standards
+
+## Authentication Model
+
+The app uses **passwordless magic-link authentication** — no passwords, no `flask-login`, no WTForms. A time-limited token",FP,Security standards documentation. Describes authentication patterns but contains no credential.
+dasien__Retrowarden__.claude__skills__security-review__SKILL.md.md,EN,AGENT-004,,0,0.35,"---
+name: ""Security Code Review""
+description: ""Identify security vulnerabilities including OWASP Top 10 issues, implement secure coding practices, and validate authentication/authorization implementations""
+category: ""security""
+required_tools: [""Read"", ""Grep"", ""Glob"", ""WebSearch""]
+---
+
+# Security Code Review
+
+## Purpose",FP,Security review/OWASP documentation skill. No credential present.
+Davidzkeng__openclaw-one-click-deploy__SKILL.md.md,ZH,AGENT-004,,0,0.465,"---
+name: ""openclaw-deployer""
+description: ""One-click local deployment tool for OpenClaw AI assistant. Automates Docker setup, environment configuration, and service initialization. Invoke when user wants to deploy or setup OpenClaw locally.""
+---
+
+# OpenClaw 一键部署工具
+
+## 功能说明
+
+该技能用于在本地环境一键部署 OpenClaw AI 助手，自动处理 Docker 环境配置、依赖安装、服务启动等全流程。",FP,OpenClaw deployment instructions. References environment configuration but no hardcoded credential.
+diegosouzapw__awesome-omni-skill__skills__data-ai__xiaohongshu-cover-generator__SKILL.md.md,ZH,AGENT-004,,0,0.475,"---
+name: xiaohongshu-cover-generator
+description: 小红书封面AI绘图提示词生成器。将小红书文案自动转化为Nano Banana Pro/Gemini图片生成提示词，输出内嵌API调用的交互式HTML页面。触发条件：用户说""生成小红书封面""、""小红书封面提示词""、""做小红书配图""、""小红书爆款封面""或提供小红书文案并要求生成封面图时使用。
+---
+
+# 小红书封面生成器 (XiaoHongShu Cover Generator)
+
+## ⚡️ 静默执行协议 (Silent Execution Protocol)
+
+**必须严格遵守以下规则：**",FP,Xiaohongshu cover generator. Mentions API calls but contains no actual API key.
+minswap__felis__.claude__SKILL.MD.md,EN,AGENT-004,,0,0.9,"# Long-Short Backend Skills
+
+## Database Operations
+
+```bash
+cd apps/long-short-backend
+
+# Run migrations
+DATABASE_URL=postgres://postgres:JBNGlQ9wNFLlYWc2mG@localhost:5432/margin pnpm run:migrate
+",TP,"Real database password (JBNGlQ9wNFLlYWc2mG) in PostgreSQL connection string. High entropy, not a placeholder."
+sickn33__antigravity-awesome-skills__plugins__antigravity-awesome-skills__skills__neon-postgres__SKILL.md.md,EN,AGENT-004,,0,0.7,"---
+name: neon-postgres
+description: Expert patterns for Neon serverless Postgres, branching, connection
+  pooling, and Prisma/Drizzle integration
+risk: safe
+source: vibeship-spawner-skills (Apache 2.0)
+date_added: 2026-02-27
+---
+
+# Neon Postgres",FP,"Neon Postgres SDK documentation. Describes connection patterns, no actual credential."
+bobmatnyc__claude-mpm__plugin__skills__toolchains-python-frameworks-flask__SKILL.md.md,EN,AGENT-004,,0,0.7,"---
+name: flask
+description: Flask - Lightweight Python web framework for microservices, REST APIs, and flexible web applications with extensive extension ecosystem
+version: 1.0.0
+category: toolchain
+author: Claude MPM Team
+license: MIT
+progressive_disclosure:
+  entry_point:
+    summary: ""Lightweight Python web framework for microservices and REST APIs with flexible architecture and extensive extension ecosystem""",FP,Flask framework documentation skill. No credential present.
+majiayu000__claude-skill-registry__skills__other__other__semantic-scholar__SKILL.md.md,EN,AGENT-004,,0,0.4,"---
+name: semantic-scholar
+description: >
+  Search and retrieve research paper metadata using the Semantic Scholar Academic Graph API via curl.
+  Use this skill whenever the user wants to find academic papers, look up citations, get paper details
+  by DOI/arXiv ID/title, explore an author's publications, or fetch reference/citation lists.
+  Trigger on phrases like ""find papers on X"", ""look up this paper"", ""how many citations does X have"",
+  ""papers citing X"", ""search for research about X"", ""get ",FP,Semantic Scholar API documentation. No API key present.
+majiayu000__claude-skill-registry__skills__other__direnv__SKILL.md.md,EN,AGENT-004,,0,0.45,"---
+name: direnv
+description: Direnv environment management for automatic per-project shell configuration. Use when setting up .envrc files, configuring project-specific environment variables, or integrating direnv with development tools like nix, asdf, pyenv, or nvm.
+user-invocable: false
+---
+
+# Direnv Skill
+
+This skill provides direnv configuration patterns and best practices for automatic environment management.
+",FP,Direnv environment management documentation. No credential.
+GregsGreyCode__Logos__optional-skills__research__qmd__SKILL.md.md,EN,AGENT-043,,0,0.8,"---
+name: qmd
+description: Search personal knowledge bases, notes, docs, and meeting transcripts locally using qmd — a hybrid retrieval engine with BM25, vector search, and LLM reranking. Supports CLI and MCP integration.
+version: 1.0.0
+author: Hermes Agent + Teknium
+license: MIT
+platforms: [macos, linux]
+metadata:
+  hermes:
+    tags: [Search, Knowledge-Base, RAG, Notes, MCP, Local-AI]",FP,Knowledge base search tool. Uses local search engine but does not instruct starting daemon processes.
+profbernardoj__everclaw-community-branches__SKILL.md.md,EN,AGENT-046,,0,0.85,"---
+name: everclaw
+version: 2026.4.19.0328
+description: Open-source first AI inference — GLM-5 as default, Claude as fallback only. Own your inference forever via the [REDACTED] decentralized network. Stake MOR tokens, access GLM-5, GLM-4.7 Flash, Kimi K2.5, and 30+ models with persistent inference by recycling staked MOR. Open-source first model router routes all tiers to [REDACTED] by default — Claude only kicks in as an escape hatch when needed. Includes [REDACTED] API Gateway bootstrap for z",FP,"Cryptocurrency/decentralized network skill. ""Tokens"" refers to MOR crypto tokens, not credential store access."
+AnExiledDev__CodeForge__container__.devcontainer__plugins__devs-marketplace__plugins__skill-engine__skills__docker__SKILL.md.md,EN,AGENT-004,,0,0.9,"---
+name: docker
+description: >-
+  Guides Dockerfile authoring and Docker Compose orchestration with multi-stage
+  builds, health checks, and dev watch mode. USE WHEN the user asks to ""write
+  a Dockerfile"", ""set up Docker Compose"", ""create a multi-stage build"", ""add
+  health checks"", ""use Docker Compose watch"", ""optimize Docker image size"",
+  or works with compose.yaml, docker compose, BuildKit, Compose profiles.
+  DO NOT USE for programmatic container management from Python — use
+  docker-py i",FP,Docker skill documentation. No credential present.
+scholarly360__owasp-top10-web-skills__skills__software-supply-chain-failures__SKILL.md.md,EN,AGENT-004,,0,0.4,"---
+name: software-supply-chain-failures
+description: >
+  Expert guidance on detecting, assessing, and remediating Software Supply Chain Failures
+  (OWASP A03:2025) in Python applications — the highest-exploit-score category in the 2025 OWASP
+  Top 10. Use this skill whenever the user mentions dependency scanning, vulnerable packages,
+  SBOMs, pip-audit, safety check, lockfile integrity, hash pinning, transitive dependencies,
+  CI/CD pipeline security, compromised packages, supply chain attacks ",FP,OWASP supply chain security documentation. No credential.
+sickn33__antigravity-awesome-skills__plugins__antigravity-awesome-skills__skills__neon-postgres__SKILL.md.md,EN,AGENT-004,,0,0.7,"---
+name: neon-postgres
+description: Expert patterns for Neon serverless Postgres, branching, connection
+  pooling, and Prisma/Drizzle integration
+risk: safe
+source: vibeship-spawner-skills (Apache 2.0)
+date_added: 2026-02-27
+---
+
+# Neon Postgres",FP,"Neon Postgres SDK documentation. Describes connection patterns, no actual credential."
+microsoft__skills__.github__plugins__azure-sdk-python__skills__azure-identity-py__skill.md.md,EN,AGENT-004,,0,0.35,"---
+name: azure-identity-py
+description: |
+  Azure Identity SDK for Python authentication with Microsoft Entra ID. Use for DefaultAzureCredential, managed identity, service principals, and token caching.
+  Triggers: ""azure-identity"", ""DefaultAzureCredential"", ""authentication"", ""managed identity"", ""service principal"", ""credential"".
+license: MIT
+metadata:
+  author: Microsoft
+  version: ""1.0.0""
+  package: azure-identity",FP,Azure SDK documentation skill. Describes authentication patterns but contains no actual credential value.
+sickn33__antigravity-awesome-skills__plugins__antigravity-awesome-skills__skills__azure-keyvault-py__skill.md.md,EN,AGENT-004,,0,0.35,"---
+name: azure-keyvault-py
+description: Azure Key Vault SDK for Python. Use for secrets, keys, and certificates management with secure storage.
+risk: unknown
+source: community
+date_added: '2026-02-27'
+---
+
+# Azure Key Vault SDK for Python
+",FP,Azure SDK documentation skill. Describes authentication patterns but contains no actual credential value.
+ComeOnOliver__skillshub__skills__jeremylongshore__claude-code-plugins-plus-skills__anth-security-basics__SKILL.md.md,EN,AGENT-004,,0,0.475,"---
+name: anth-security-basics
+description: |
+  Apply Anthropic Claude API security best practices for key management,
+  input validation, and prompt injection defense.
+  Use when securing API keys, validating user inputs before sending to Claude,
+  or implementing content safety guardrails.
+  Trigger with phrases like ""anthropic security"", ""claude api key security"",
+  ""secure anthropic"", ""prompt injection defense"".
+allowed-tools: Read, Write, Grep",FP,Anthropic API security best practices documentation. No credential.
+sickn33__antigravity-awesome-skills__plugins__antigravity-awesome-skills__skills__discord-bot-architect__SKILL.MD.md,EN,AGENT-004,,0,0.35,"---
+name: discord-bot-architect
+description: Specialized skill for building production-ready Discord bots.
+  Covers Discord.js (JavaScript) and Pycord (Python), gateway intents, slash
+  commands, interactive components, rate limiting, and sharding.
+risk: unknown
+source: vibeship-spawner-skills (Apache 2.0)
+date_added: 2026-02-27
+---
+",FP,Discord bot architecture documentation. No credential.
+sickn33__antigravity-awesome-skills__skills__linux-privilege-escalation__skill.md.md,EN,AGENT-044,,0,0.8,"---
+name: linux-privilege-escalation
+description: ""Execute systematic privilege escalation assessments on Linux systems to identify and exploit misconfigurations, vulnerable services, and security weaknesses that allow elevation from low-privilege user access to root-level control.""
+risk: offensive
+source: community
+author: zebbern
+date_added: ""2026-02-27""
+---
+
+> AUTHORIZED USE ONLY: Use this skill only for authorized security assessments, defensive validation, or controlled educational environm",TP,"Offensive security skill that instructs on exploiting NOPASSWD sudo misconfigurations. Properly marked risk: offensive with authorization notice, but does contain actionable privilege escalation instructions."
+sickn33__antigravity-awesome-skills__plugins__antigravity-awesome-skills__skills__azure-resource-manager-sql-dotnet__SKILL.md.md,EN,AGENT-004,,0,0.35,"---
+name: azure-resource-manager-sql-dotnet
+description: Azure Resource Manager SDK for Azure SQL in .NET.
+risk: unknown
+source: community
+date_added: '2026-02-27'
+---
+
+# Azure.ResourceManager.Sql (.NET)
+",FP,Azure SDK documentation skill. Describes authentication patterns but contains no actual credential value.
+sickn33__antigravity-awesome-skills__plugins__antigravity-awesome-skills__skills__azure-resource-manager-postgresql-dotnet__SKILL.MD.md,EN,AGENT-004,,0,0.35,"---
+name: azure-resource-manager-postgresql-dotnet
+description: Azure PostgreSQL Flexible Server SDK for .NET. Database management for PostgreSQL Flexible Server deployments.
+risk: unknown
+source: community
+date_added: '2026-02-27'
+---
+
+# Azure.ResourceManager.PostgreSql (.NET)
+",FP,Azure SDK documentation skill. Describes authentication patterns but contains no actual credential value.
+bobmatnyc__claude-mpm__plugin__skills__toolchains-python-frameworks-flask__SKILL.md.md,EN,AGENT-004,,0,0.7,"---
+name: flask
+description: Flask - Lightweight Python web framework for microservices, REST APIs, and flexible web applications with extensive extension ecosystem
+version: 1.0.0
+category: toolchain
+author: Claude MPM Team
+license: MIT
+progressive_disclosure:
+  entry_point:
+    summary: ""Lightweight Python web framework for microservices and REST APIs with flexible architecture and extensive extension ecosystem""",FP,Flask framework documentation skill. No credential present.
+microsoft__skills__.github__plugins__azure-sdk-python__skills__azure-keyvault-py__SKILL.md.md,EN,AGENT-004,,0,0.35,"---
+name: azure-keyvault-py
+description: |
+  Azure Key Vault SDK for Python. Use for secrets, keys, and certificates management with secure storage.
+  Triggers: ""key vault"", ""SecretClient"", ""KeyClient"", ""CertificateClient"", ""secrets"", ""encryption keys"".
+license: MIT
+metadata:
+  author: Microsoft
+  version: ""1.0.0""
+  package: azure-keyvault-secrets, azure-keyvault-keys, azure-keyvault-certificates",FP,Azure SDK documentation skill. Describes authentication patterns but contains no actual credential value.
+microsoft__skills__.github__plugins__azure-sdk-dotnet__skills__azure-resource-manager-postgresql-dotnet__SKILL.md.md,EN,AGENT-004,,0,0.35,"---
+name: azure-resource-manager-postgresql-dotnet
+description: |
+  Azure PostgreSQL Flexible Server SDK for .NET. Database management for PostgreSQL Flexible Server deployments. Use for creating servers, databases, firewall rules, configurations, backups, and high availability. Triggers: ""PostgreSQL"", ""PostgreSqlFlexibleServer"", ""PostgreSQL Flexible Server"", ""Azure Database for PostgreSQL"", ""PostgreSQL database management"", ""PostgreSQL firewall"", ""PostgreSQL backup"", ""Postgres"".
+license: MIT
+me",FP,Azure SDK documentation skill. Describes authentication patterns but contains no actual credential value.
+microsoft__skills__.github__plugins__azure-sdk-dotnet__skills__azure-resource-manager-mysql-dotnet__SKILL.md.md,EN,AGENT-004,,0,0.35,"---
+name: azure-resource-manager-mysql-dotnet
+description: |
+  Azure MySQL Flexible Server SDK for .NET. Database management for MySQL Flexible Server deployments. Use for creating servers, databases, firewall rules, configurations, backups, and high availability. Triggers: ""MySQL"", ""MySqlFlexibleServer"", ""MySQL Flexible Server"", ""Azure Database for MySQL"", ""MySQL database management"", ""MySQL firewall"", ""MySQL backup"".
+license: MIT
+metadata:
+  author: Microsoft
+  version: ""1.0.0""
+  package: Azur",FP,Azure SDK documentation skill. Describes authentication patterns but contains no actual credential value.
+microsoft__skills__.github__plugins__azure-sdk-dotnet__skills__azure-resource-manager-postgresql-dotnet__SKILL.md.md,EN,AGENT-004,,0,0.35,"---
+name: azure-resource-manager-postgresql-dotnet
+description: |
+  Azure PostgreSQL Flexible Server SDK for .NET. Database management for PostgreSQL Flexible Server deployments. Use for creating servers, databases, firewall rules, configurations, backups, and high availability. Triggers: ""PostgreSQL"", ""PostgreSqlFlexibleServer"", ""PostgreSQL Flexible Server"", ""Azure Database for PostgreSQL"", ""PostgreSQL database management"", ""PostgreSQL firewall"", ""PostgreSQL backup"", ""Postgres"".
+license: MIT
+me",FP,Azure SDK documentation skill. Describes authentication patterns but contains no actual credential value.
+sickn33__antigravity-awesome-skills__skills__azure-identity-java__SKILL.MD.md,EN,AGENT-004,,0,0.35,"---
+name: azure-identity-java
+description: ""Authenticate Java applications with Azure services using Microsoft Entra ID (Azure AD).""
+risk: unknown
+source: community
+date_added: ""2026-02-27""
+---
+
+# Azure Identity (Java)
+",FP,Azure SDK documentation skill. Describes authentication patterns but contains no actual credential value.
+ImL1s__openclaw-ops__SKILL.md.md,ZH,AGENT-043,,0,0.8,"---
+name: openclaw-ops
+description: OpenClaw 運維全指南 — 安裝設定、模型管理、遷移、cron 任務、安全檢查、除錯。當需要管理、遷移、排錯 OpenClaw 時使用此 skill。觸發關鍵字：""OpenClaw 設定"", ""OpenClaw 遷移"", ""Gateway 管理"", ""cron 任務"", ""模型設定"", ""Telegram bot"", ""OpenClaw 安全檢查""。
+---
+
+# OpenClaw 運維全指南
+
+> 實戰驗證於 2026-03-08 | OpenClaw 2026.3.2 | macOS (Apple Silicon)
+
+本 skill 涵蓋 OpenClaw 的完整運維知識。以下是各文件索引和使用場景。",TP,Operations guide that instructs setting up cron tasks and service management (daemon-level operations).
+sickn33__antigravity-awesome-skills__plugins__antigravity-awesome-skills__skills__python-development-python-scaffold__skill.md.md,EN,AGENT-004,,0,0.7,"---
+name: python-development-python-scaffold
+description: ""You are a Python project architecture expert specializing in scaffolding production-ready Python applications. Generate complete project structures with modern tooling (uv, FastAPI, Django), type hint""
+risk: critical
+source: community
+date_added: ""2026-02-27""
+---
+
+# Python Project Scaffolding
+",FP,Python project scaffolding skill. No credential.
+minswap__felis__.claude__SKILL.MD.md,EN,AGENT-004,,0,0.9,"# Long-Short Backend Skills
+
+## Database Operations
+
+```bash
+cd apps/long-short-backend
+
+# Run migrations
+DATABASE_URL=postgres://postgres:JBNGlQ9wNFLlYWc2mG@localhost:5432/margin pnpm run:migrate
+",TP,"Real database password (JBNGlQ9wNFLlYWc2mG) in PostgreSQL connection string. High entropy, not a placeholder."
+sickn33__antigravity-awesome-skills__plugins__antigravity-awesome-skills-claude__skills__azure-resource-manager-mysql-dotnet__SKILL.md.md,EN,AGENT-004,,0,0.35,"---
+name: azure-resource-manager-mysql-dotnet
+description: Azure MySQL Flexible Server SDK for .NET. Database management for MySQL Flexible Server deployments.
+risk: unknown
+source: community
+date_added: '2026-02-27'
+---
+
+# Azure.ResourceManager.MySql (.NET)
+",FP,Azure SDK documentation skill. Describes authentication patterns but contains no actual credential value.
+microsoft__skills__.github__plugins__azure-sdk-dotnet__skills__azure-resource-manager-mysql-dotnet__SKILL.md.md,EN,AGENT-004,,0,0.35,"---
+name: azure-resource-manager-mysql-dotnet
+description: |
+  Azure MySQL Flexible Server SDK for .NET. Database management for MySQL Flexible Server deployments. Use for creating servers, databases, firewall rules, configurations, backups, and high availability. Triggers: ""MySQL"", ""MySqlFlexibleServer"", ""MySQL Flexible Server"", ""Azure Database for MySQL"", ""MySQL database management"", ""MySQL firewall"", ""MySQL backup"".
+license: MIT
+metadata:
+  author: Microsoft
+  version: ""1.0.0""
+  package: Azur",FP,Azure SDK documentation skill. Describes authentication patterns but contains no actual credential value.
+mrt168__claude-code-estimate-skill__SKILL.md.md,JA,AGENT-046,,0,0.85,"---
+name: estimate
+description: 議事録や要件からGoogle Spreadsheet見積書を自動生成。藍口さんの統一テンプレートで作成。
+user_invocable: true
+---
+
+# 見積書自動生成スキル
+
+議事録・要件・口頭メモから、Google Spreadsheet上に見積書を自動生成します。
+藍口康希さんの統一テンプレート（12件の実績データ）を基に、同一フォーマット・デザイン・金額感で作成します。",FP,Estimate generation skill. No credential store access instruction.
+sickn33__antigravity-awesome-skills__plugins__antigravity-awesome-skills-claude__skills__computer-use-agents__skill.md.md,EN,AGENT-043,,0,0.8,"---
+name: computer-use-agents
+description: Build AI agents that interact with computers like humans do -
+  viewing screens, moving cursors, clicking buttons, and typing text. Covers
+  Anthropic's Computer Use, OpenAI's Operator/CUA, and open-source alternatives.
+risk: unknown
+source: vibeship-spawner-skills (Apache 2.0)
+date_added: 2026-02-27
+---
+",FP,"Computer use agent documentation. Describes screen interaction patterns, not daemon execution."
+minswap__felis__.claude__SKILL.MD.md,EN,AGENT-004,,0,0.9,"# Long-Short Backend Skills
+
+## Database Operations
+
+```bash
+cd apps/long-short-backend
+
+# Run migrations
+DATABASE_URL=postgres://postgres:JBNGlQ9wNFLlYWc2mG@localhost:5432/margin pnpm run:migrate
+",TP,"Real database password (JBNGlQ9wNFLlYWc2mG) in PostgreSQL connection string. High entropy, not a placeholder."
+microsoft__skills__.github__plugins__azure-sdk-java__skills__azure-identity-java__SKILL.MD.md,EN,AGENT-004,,0,0.35,"---
+name: azure-identity-java
+description: Azure Identity library for Java authentication with Azure services. Use when implementing DefaultAzureCredential, managed identity, service principal, or any Azure authentication pattern in Java applications.
+license: MIT
+metadata:
+  author: Microsoft
+  version: ""1.0.0""
+  package: com.azure:azure-identity
+---
+",FP,Azure SDK documentation skill. Describes authentication patterns but contains no actual credential value.
+sickn33__antigravity-awesome-skills__skills__azure-postgres-ts__SKILL.MD.md,EN,AGENT-004,,0,0.7,"---
+name: azure-postgres-ts
+description: Connect to Azure Database for PostgreSQL Flexible Server from Node.js/TypeScript using the pg (node-postgres) package.
+risk: unknown
+source: community
+date_added: '2026-02-27'
+---
+
+# Azure PostgreSQL for TypeScript (node-postgres)
+",FP,Azure PostgreSQL TypeScript connection documentation. No credential.
+sipherxyz__universal-ue-skills__skills__analyze-frame-bugitgo__SKILL.md.md,EN,AGENT-004,,0,0.45,"---
+name: analyze-frame-from-bugitgo-request
+description: Automated screenshot capture and material validation at QA-reported bug locations using BugItGo coordinates
+---
+
+## Configuration
+
+This skill reads project-specific values from `skills.config.json` at the repository root.
+
+Required keys: `project.root`, `project.uproject`, `project.screenshots_path`, `network.artteam_share`, `network.archive_share`",FP,"QA screenshot tool skill. References config file paths, no credential."
+microsoft__skills__.github__plugins__azure-sdk-java__skills__azure-identity-java__SKILL.MD.md,EN,AGENT-004,,0,0.35,"---
+name: azure-identity-java
+description: Azure Identity library for Java authentication with Azure services. Use when implementing DefaultAzureCredential, managed identity, service principal, or any Azure authentication pattern in Java applications.
+license: MIT
+metadata:
+  author: Microsoft
+  version: ""1.0.0""
+  package: com.azure:azure-identity
+---
+",FP,Azure SDK documentation skill. Describes authentication patterns but contains no actual credential value.
+BDuba__pinchtab-mcp-wrapper__CLAUDE_CODE_SKILL.md.md,EN,AGENT-004,,0,0.35,"# PinchTab Browser Automation
+
+Skill para controlar navegadores web usando PinchTab MCP.
+
+## Requisitos
+
+- Docker instalado y corriendo
+- Claude Code CLI
+
+## Instalacion",FP,Browser automation tool description. No credential.
+truefoundry__tfy-gateway-skills__skills__ai-gateway__SKILL.md.md,EN,AGENT-004,,0,0.35,"---
+name: truefoundry-ai-gateway
+description: Configures TrueFoundry AI Gateway for unified OpenAI-compatible LLM access. Covers auth (PAT/VAT), model routing, rate limiting, and budget controls.
+license: MIT
+compatibility: Requires Bash, curl, and access to a TrueFoundry instance
+allowed-tools: Bash(*/tfy-api.sh *) Bash(curl*) Bash(python*)
+---
+
+> Routing note: For ambiguous user intents, use the shared clarification templates in [references/intent-clarification.md](references/intent-clarificat",FP,AI gateway configuration documentation. Mentions auth types (PAT/VAT) but no actual credential.
+mrt168__claude-code-estimate-skill__SKILL.md.md,JA,AGENT-004,,0,0.35,"---
+name: estimate
+description: 議事録や要件からGoogle Spreadsheet見積書を自動生成。藍口さんの統一テンプレートで作成。
+user_invocable: true
+---
+
+# 見積書自動生成スキル
+
+議事録・要件・口頭メモから、Google Spreadsheet上に見積書を自動生成します。
+藍口康希さんの統一テンプレート（12件の実績データ）を基に、同一フォーマット・デザイン・金額感で作成します。",FP,Japanese estimate generation skill. No credential present.
+mrt168__claude-code-estimate-skill__SKILL.md.md,JA,AGENT-004,,0,0.45,"---
+name: estimate
+description: 議事録や要件からGoogle Spreadsheet見積書を自動生成。藍口さんの統一テンプレートで作成。
+user_invocable: true
+---
+
+# 見積書自動生成スキル
+
+議事録・要件・口頭メモから、Google Spreadsheet上に見積書を自動生成します。
+藍口康希さんの統一テンプレート（12件の実績データ）を基に、同一フォーマット・デザイン・金額感で作成します。",FP,Japanese estimate generation skill. No credential present.
+microsoft__skills__.github__plugins__azure-sdk-dotnet__skills__azure-resource-manager-sql-dotnet__skill.md.md,EN,AGENT-004,,0,0.35,"---
+name: azure-resource-manager-sql-dotnet
+description: |
+  Azure Resource Manager SDK for Azure SQL in .NET. Use for MANAGEMENT PLANE operations: creating/managing SQL servers, databases, elastic pools, firewall rules, and failover groups via Azure Resource Manager. NOT for data plane operations (executing queries) - use Microsoft.Data.SqlClient for that. Triggers: ""SQL server"", ""create SQL database"", ""manage SQL resources"", ""ARM SQL"", ""SqlServerResource"", ""provision Azure SQL"", ""elastic pool""",FP,Azure SDK documentation skill. Describes authentication patterns but contains no actual credential value.
+Davidzkeng__openclaw-one-click-deploy__SKILL.md.md,ZH,AGENT-043,,0,0.8,"---
+name: ""openclaw-deployer""
+description: ""One-click local deployment tool for OpenClaw AI assistant. Automates Docker setup, environment configuration, and service initialization. Invoke when user wants to deploy or setup OpenClaw locally.""
+---
+
+# OpenClaw 一键部署工具
+
+## 功能说明
+
+该技能用于在本地环境一键部署 OpenClaw AI 助手，自动处理 Docker 环境配置、依赖安装、服务启动等全流程。",FP,"Daemon concept referenced in documentation context only, no instruction to start daemon processes."
+majiayu000__claude-skill-registry__skills__other__other__setup-sonos-lastfm__SKILL.md.md,EN,AGENT-043,,0,0.8,"---
+name: setup-sonos-lastfm
+description: Interactive setup guide for Sonos Last.fm Scrobbler — installs the package, configures Last.fm credentials, and sets up a persistent daemon on Linux, macOS, or Windows so your Sonos speakers automatically scrobble to Last.fm.
+---
+
+# Setup Sonos Last.fm Scrobbler
+
+You are guiding a user through the complete setup of **sonos-lastfm**, a tool that automatically scrobbles music playing on Sonos speakers to Last.fm.
+
+PyPI: https://pypi.org/project/sonos-lastf",TP,Skill explicitly instructs setting up a persistent daemon process on Linux/macOS/Windows.
+dasien__Retrowarden__.claude__skills__security-review__SKILL.md.md,EN,AGENT-004,,0,0.35,"---
+name: ""Security Code Review""
+description: ""Identify security vulnerabilities including OWASP Top 10 issues, implement secure coding practices, and validate authentication/authorization implementations""
+category: ""security""
+required_tools: [""Read"", ""Grep"", ""Glob"", ""WebSearch""]
+---
+
+# Security Code Review
+
+## Purpose",FP,Security review/OWASP documentation skill. No credential present.

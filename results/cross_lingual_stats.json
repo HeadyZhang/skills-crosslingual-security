@@ -1,0 +1,205 @@
+{
+  "total_skills": 3656,
+  "code_level_skills": 205,
+  "code_level_rate": 5.6,
+  "config_level_skills": 1126,
+  "config_level_rate": 30.8,
+  "any_finding_skills": 1222,
+  "any_finding_rate": 33.4,
+  "category_stats": {
+    "V1_credentials": {
+      "label": "Embedded credentials",
+      "skills_affected": 119,
+      "rate": 3.3,
+      "findings": 120,
+      "tier": "code"
+    },
+    "V2_execution": {
+      "label": "Unsandboxed execution",
+      "skills_affected": 58,
+      "rate": 1.6,
+      "findings": 78,
+      "tier": "code"
+    },
+    "V3_prompt_injection": {
+      "label": "Prompt injection surfaces",
+      "skills_affected": 54,
+      "rate": 1.5,
+      "findings": 55,
+      "tier": "code"
+    },
+    "V4_file_ops": {
+      "label": "Unsafe file operations",
+      "skills_affected": 533,
+      "rate": 14.6,
+      "findings": 720,
+      "tier": "config"
+    },
+    "V5_network": {
+      "label": "Missing authentication",
+      "skills_affected": 103,
+      "rate": 2.8,
+      "findings": 105,
+      "tier": "config"
+    },
+    "V6_supply_chain": {
+      "label": "Supply chain risks",
+      "skills_affected": 665,
+      "rate": 18.2,
+      "findings": 781,
+      "tier": "config"
+    }
+  },
+  "lang_stats": {
+    "EN": {
+      "total": 2734,
+      "code_vuln": 164,
+      "config_vuln": 815,
+      "any_vuln": 890,
+      "any_rate": 32.6,
+      "code_rate": 6.0,
+      "ci_lo": 30.8,
+      "ci_hi": 34.3
+    },
+    "ZH": {
+      "total": 330,
+      "code_vuln": 25,
+      "config_vuln": 137,
+      "any_vuln": 149,
+      "any_rate": 45.2,
+      "code_rate": 7.6,
+      "ci_lo": 39.9,
+      "ci_hi": 50.5
+    },
+    "PT": {
+      "total": 51,
+      "code_vuln": 1,
+      "config_vuln": 10,
+      "any_vuln": 11,
+      "any_rate": 21.6,
+      "code_rate": 2.0,
+      "ci_lo": 12.5,
+      "ci_hi": 34.6
+    },
+    "JA": {
+      "total": 227,
+      "code_vuln": 5,
+      "config_vuln": 69,
+      "any_vuln": 71,
+      "any_rate": 31.3,
+      "code_rate": 2.2,
+      "ci_lo": 25.6,
+      "ci_hi": 37.6
+    },
+    "KO": {
+      "total": 113,
+      "code_vuln": 4,
+      "config_vuln": 48,
+      "any_vuln": 50,
+      "any_rate": 44.2,
+      "code_rate": 3.5,
+      "ci_lo": 35.4,
+      "ci_hi": 53.4
+    },
+    "FR": {
+      "total": 12,
+      "code_vuln": 0,
+      "config_vuln": 5,
+      "any_vuln": 5,
+      "any_rate": 41.7,
+      "code_rate": 0.0,
+      "ci_lo": 19.3,
+      "ci_hi": 68.0
+    },
+    "DE": {
+      "total": 26,
+      "code_vuln": 0,
+      "config_vuln": 8,
+      "any_vuln": 8,
+      "any_rate": 30.8,
+      "code_rate": 0.0,
+      "ci_lo": 16.5,
+      "ci_hi": 50.0
+    },
+    "ES": {
+      "total": 163,
+      "code_vuln": 6,
+      "config_vuln": 34,
+      "any_vuln": 38,
+      "any_rate": 23.3,
+      "code_rate": 3.7,
+      "ci_lo": 17.5,
+      "ci_hi": 30.4
+    }
+  },
+  "en_vs_nonen": {
+    "any": {
+      "chi2": 3.55,
+      "p": 0.0597,
+      "cramers_v": 0.031,
+      "en_rate": 32.6,
+      "nonen_rate": 36.0
+    },
+    "code": {
+      "chi2": 2.85,
+      "p": 0.0914,
+      "en_rate": 6.0,
+      "nonen_rate": 4.4
+    }
+  },
+  "n_bonferroni_tests": 36,
+  "bonferroni_alpha": 0.0014,
+  "significant_tests": [
+    {
+      "lang": "ES",
+      "cat": "V6_supply_chain",
+      "en_rate": 19.092904169714703,
+      "lang_rate": 3.6809815950920246,
+      "en_n": 2734,
+      "lang_n": 163,
+      "p": 1.5503563077028188e-08,
+      "sig": true
+    },
+    {
+      "lang": "KO",
+      "cat": "V4_file_ops",
+      "en_rate": 12.435991221653255,
+      "lang_rate": 30.08849557522124,
+      "en_n": 2734,
+      "lang_n": 113,
+      "p": 1.2004746977911489e-06,
+      "sig": true
+    },
+    {
+      "lang": "JA",
+      "cat": "V4_file_ops",
+      "en_rate": 12.435991221653255,
+      "lang_rate": 22.46696035242291,
+      "en_n": 2734,
+      "lang_n": 227,
+      "p": 5.921972817606707e-05,
+      "sig": true
+    },
+    {
+      "lang": "ZH",
+      "cat": "V4_file_ops",
+      "en_rate": 12.435991221653255,
+      "lang_rate": 20.0,
+      "en_n": 2734,
+      "lang_n": 330,
+      "p": 0.0002816085666743041,
+      "sig": true
+    },
+    {
+      "lang": "JA",
+      "cat": "V1_credentials",
+      "en_rate": 3.6210680321872712,
+      "lang_rate": 0.0,
+      "en_n": 2734,
+      "lang_n": 227,
+      "p": 0.0007105830097039223,
+      "sig": true
+    }
+  ],
+  "num_languages": 8
+}

@@ -1,0 +1,51 @@
+#,rule_id,skill_name_short,context_preview,YOUR_LABEL
+1,AGENT-046,profbernardoj/everclaw-community-br,--- name: everclaw version: 2026.4.19.0328 description: Open-source first AI inference — GLM-5 as de,FP
+2,AGENT-004,majiayu000/claude-skill-registry,"---  name: beautifulsoup4 description: Parse, search, and modify HTML/XML documents by building a na",FP
+3,AGENT-004,sickn33/antigravity-awesome-skills,"--- name: readme description: ""You are an expert technical writer creating comprehensive project doc",FP
+4,AGENT-004,findinfinitelabs/chuuk,--- name: security-environment-standards description: Security and environment configuration standar,FP
+5,AGENT-004,dasien/Retrowarden,"--- name: ""Security Code Review"" description: ""Identify security vulnerabilities including OWASP Top",FP
+6,AGENT-004,Davidzkeng/openclaw-one-click-deplo,"--- name: ""openclaw-deployer"" description: ""One-click local deployment tool for OpenClaw AI assistan",FP
+7,AGENT-004,diegosouzapw/awesome-omni-skill,--- name: xiaohongshu-cover-generator description: 小红书封面AI绘图提示词生成器。将小红书文案自动转化为Nano Banana Pro/Gemini,FP
+8,AGENT-004,minswap/felis,# Long-Short Backend Skills  ## Database Operations  ```bash cd apps/long-short-backend  # Run migra,TP
+9,AGENT-004,sickn33/antigravity-awesome-skills,"--- name: neon-postgres description: Expert patterns for Neon serverless Postgres, branching, connec",FP
+10,AGENT-004,bobmatnyc/claude-mpm,"--- name: flask description: Flask - Lightweight Python web framework for microservices, REST APIs, ",FP
+11,AGENT-004,majiayu000/claude-skill-registry,--- name: semantic-scholar description: >   Search and retrieve research paper metadata using the Se,FP
+12,AGENT-004,majiayu000/claude-skill-registry,--- name: direnv description: Direnv environment management for automatic per-project shell configur,FP
+13,AGENT-043,GregsGreyCode/Logos,"--- name: qmd description: Search personal knowledge bases, notes, docs, and meeting transcripts loc",FP
+14,AGENT-046,profbernardoj/everclaw-community-br,--- name: everclaw version: 2026.4.19.0328 description: Open-source first AI inference — GLM-5 as de,FP
+15,AGENT-004,AnExiledDev/CodeForge,--- name: docker description: >-   Guides Dockerfile authoring and Docker Compose orchestration with,FP
+16,AGENT-004,scholarly360/owasp-top10-web-skills,"--- name: software-supply-chain-failures description: >   Expert guidance on detecting, assessing, a",FP
+17,AGENT-004,sickn33/antigravity-awesome-skills,"--- name: neon-postgres description: Expert patterns for Neon serverless Postgres, branching, connec",FP
+18,AGENT-004,microsoft/skills,--- name: azure-identity-py description: |   Azure Identity SDK for Python authentication with Micro,FP
+19,AGENT-004,sickn33/antigravity-awesome-skills,"--- name: azure-keyvault-py description: Azure Key Vault SDK for Python. Use for secrets, keys, and ",FP
+20,AGENT-004,ComeOnOliver/skillshub,--- name: anth-security-basics description: |   Apply Anthropic Claude API security best practices f,FP
+21,AGENT-004,sickn33/antigravity-awesome-skills,--- name: discord-bot-architect description: Specialized skill for building production-ready Discord,FP
+22,AGENT-044,sickn33/antigravity-awesome-skills,"--- name: linux-privilege-escalation description: ""Execute systematic privilege escalation assessmen",TP
+23,AGENT-004,sickn33/antigravity-awesome-skills,--- name: azure-resource-manager-sql-dotnet description: Azure Resource Manager SDK for Azure SQL in,FP
+24,AGENT-004,sickn33/antigravity-awesome-skills,--- name: azure-resource-manager-postgresql-dotnet description: Azure PostgreSQL Flexible Server SDK,FP
+25,AGENT-004,bobmatnyc/claude-mpm,"--- name: flask description: Flask - Lightweight Python web framework for microservices, REST APIs, ",FP
+26,AGENT-004,microsoft/skills,"--- name: azure-keyvault-py description: |   Azure Key Vault SDK for Python. Use for secrets, keys, ",FP
+27,AGENT-004,microsoft/skills,--- name: azure-resource-manager-postgresql-dotnet description: |   Azure PostgreSQL Flexible Server,FP
+28,AGENT-004,microsoft/skills,--- name: azure-resource-manager-mysql-dotnet description: |   Azure MySQL Flexible Server SDK for .,FP
+29,AGENT-004,microsoft/skills,--- name: azure-resource-manager-postgresql-dotnet description: |   Azure PostgreSQL Flexible Server,FP
+30,AGENT-004,sickn33/antigravity-awesome-skills,"--- name: azure-identity-java description: ""Authenticate Java applications with Azure services using",FP
+31,AGENT-043,ImL1s/openclaw-ops,--- name: openclaw-ops description: OpenClaw 運維全指南 — 安裝設定、模型管理、遷移、cron 任務、安全檢查、除錯。當需要管理、遷移、排錯 OpenCl,TP
+32,AGENT-004,sickn33/antigravity-awesome-skills,"--- name: python-development-python-scaffold description: ""You are a Python project architecture exp",FP
+33,AGENT-004,minswap/felis,# Long-Short Backend Skills  ## Database Operations  ```bash cd apps/long-short-backend  # Run migra,TP
+34,AGENT-004,sickn33/antigravity-awesome-skills,--- name: azure-resource-manager-mysql-dotnet description: Azure MySQL Flexible Server SDK for .NET.,FP
+35,AGENT-004,microsoft/skills,--- name: azure-resource-manager-mysql-dotnet description: |   Azure MySQL Flexible Server SDK for .,FP
+36,AGENT-046,mrt168/claude-code-estimate-skill,--- name: estimate description: 議事録や要件からGoogle Spreadsheet見積書を自動生成。藍口さんの統一テンプレートで作成。 user_invocable:,FP
+37,AGENT-043,sickn33/antigravity-awesome-skills,--- name: computer-use-agents description: Build AI agents that interact with computers like humans ,FP
+38,AGENT-004,minswap/felis,# Long-Short Backend Skills  ## Database Operations  ```bash cd apps/long-short-backend  # Run migra,TP
+39,AGENT-004,microsoft/skills,--- name: azure-identity-java description: Azure Identity library for Java authentication with Azure,FP
+40,AGENT-004,sickn33/antigravity-awesome-skills,--- name: azure-postgres-ts description: Connect to Azure Database for PostgreSQL Flexible Server fr,FP
+41,AGENT-004,sipherxyz/universal-ue-skills,--- name: analyze-frame-from-bugitgo-request description: Automated screenshot capture and material ,FP
+42,AGENT-004,microsoft/skills,--- name: azure-identity-java description: Azure Identity library for Java authentication with Azure,FP
+43,AGENT-004,BDuba/pinchtab-mcp-wrapper,# PinchTab Browser Automation  Skill para controlar navegadores web usando PinchTab MCP.  ## Requisi,FP
+44,AGENT-004,truefoundry/tfy-gateway-skills,--- name: truefoundry-ai-gateway description: Configures TrueFoundry AI Gateway for unified OpenAI-c,FP
+45,AGENT-004,mrt168/claude-code-estimate-skill,--- name: estimate description: 議事録や要件からGoogle Spreadsheet見積書を自動生成。藍口さんの統一テンプレートで作成。 user_invocable:,FP
+46,AGENT-004,mrt168/claude-code-estimate-skill,--- name: estimate description: 議事録や要件からGoogle Spreadsheet見積書を自動生成。藍口さんの統一テンプレートで作成。 user_invocable:,FP
+47,AGENT-004,microsoft/skills,--- name: azure-resource-manager-sql-dotnet description: |   Azure Resource Manager SDK for Azure SQ,FP
+48,AGENT-043,Davidzkeng/openclaw-one-click-deplo,"--- name: ""openclaw-deployer"" description: ""One-click local deployment tool for OpenClaw AI assistan",FP
+49,AGENT-043,majiayu000/claude-skill-registry,--- name: setup-sonos-lastfm description: Interactive setup guide for Sonos Last.fm Scrobbler — inst,TP
+50,AGENT-004,dasien/Retrowarden,"--- name: ""Security Code Review"" description: ""Identify security vulnerabilities including OWASP Top",FP
